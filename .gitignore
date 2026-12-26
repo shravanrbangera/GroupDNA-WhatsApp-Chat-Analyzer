@@ -1,0 +1,43 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Jupyter / Google Colab local checkpoints
+.ipynb_checkpoints/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+env/
+
+# IDE and editor temporary files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.project
+.pydevproject
+
+# OS generated files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Logs and test caches
+*.log
+.pytest_cache/
+.mypy_cache/
+
+# Privacy notice:
+# Do NOT commit private personal WhatsApp chat exports (.txt) to a public repository.
+# Only include hostel_bois.txt if it is a synthetic/sample dataset intended for public distribution.
+# Example: uncomment below to ignore any other chat exports locally:
+# private_chat.txt

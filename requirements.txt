@@ -1,0 +1,4 @@
+# External Python dependencies for GroupDNA
+# Note: Only NumPy is listed based on the project specification.
+# Verify against the import cells of GroupDNA_Shravan.ipynb once copied from Google Colab.
+numpy
